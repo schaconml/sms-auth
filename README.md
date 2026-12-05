@@ -8,9 +8,11 @@ Stack: PHP 8+ • Slim Framework 4 • Eloquent ORM • Composer • `slim/psr7`
 
 ```bat
 cd sms-auth
-C:\xampp\php\composer.bat install --no-interaction
-C:\xampp\php\composer.bat dump-autoload
+composer install --no-interaction
+composer dump-autoload
 ```
+
+> Si `composer` no está en el PATH, usa `C:\xampp\php\composer.bat`.
 
 Importar la base:
 
@@ -40,8 +42,10 @@ APP_PORT=8001
 ## Encendido
 
 ```bat
-C:\xampp\php\php.exe -S 127.0.0.1:8001 -t public
+php -S 127.0.0.1:8001 -t public
 ```
+
+> Si `php` no está en el PATH, usa `C:\xampp\php\php.exe`.
 
 Zona horaria: `America/Bogota` (primera línea de `public/index.php`).
 
